@@ -1,0 +1,59 @@
+{
+  "name": "@shadahmad7/react-native-keyboard-manager",
+  "version": "0.0.1",
+  "main": "dist/index.js",
+  "module": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "react-native": "dist/index.js",
+  "description": "iOS-only React Native TurboModule wrapper for IQKeyboardManager, enabling advanced keyboard handling with New Architecture support.",
+  "license": "MIT",
+  "author": "Shad Ahmad",
+  "homepage": "https://github.com/shadahmad7/react-native-keyboard-manager#readme",
+  "bugs": {
+    "url": "https://github.com/shadahmad7/react-native-keyboard-manager/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/shadahmad7/react-native-keyboard-manager.git"
+  },
+  "scripts": {
+    "build": "tsc && mkdir -p dist/specs && cp -r src/specs/* dist/specs/",
+    "clean": "rm -rf dist",
+    "prepare": "npm run build"
+  },
+  "keywords": [
+    "react-native",
+    "keyboard-manager",
+    "iqkeyboardmanager",
+    "new-architecture",
+    "turbo-module",
+    "ios",
+    "xcode",
+    "typescript",
+    "shadahmad7"
+  ],
+  "files": [
+    "dist",
+    "src/specs",
+    "ios",
+    "react-native-keyboard-manager.podspec",
+    "README.md"
+  ],
+  "codegenConfig": {
+    "name": "ReactNativeKeyboardManager",
+    "type": "modules",
+    "jsSrcsDir": "dist/specs",
+    "ios": {
+      "libraryName": "ReactNativeKeyboardManager",
+      "podspecPath": "react-native-keyboard-manager.podspec"
+    }
+  },
+  "devDependencies": {
+    "@types/react": "^19.2.3",
+    "typescript": "^5.9.3"
+  },
+  "peerDependencies": {
+    "react": ">=18.0.0",
+    "react-native": ">=0.73.0"
+  }
+}
